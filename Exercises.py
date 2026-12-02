@@ -29,15 +29,13 @@ def recaman(N):
     return a
 
     # Exercise 3: list sorting
-
-mylist=[1,-99,89,0,234,77,-748,11]
-mylist.sort()
-mylist.reverse()
-print(mylist)
+def sorting(mylist):
+    mylist.sort()
+    mylist.reverse()
+    return mylist
 
      # Exercise 4: Intersection
 
-l1 = ['a','b',1, 2, 5, 7, 11, 'hello']
-l2 = [2, 7, 13, 'hello']
-common = set(l1).intersection(set(l2))
-print(common)
+def intersection(l1, l2):
+  common = set(l1).intersection(set(l2))
+  return common
